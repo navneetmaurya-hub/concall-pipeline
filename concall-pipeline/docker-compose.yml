@@ -1,0 +1,7 @@
+services:
+  pipeline:
+    build: .
+    ports: ["8000:8000"]
+    env_file: .env          # API keys live here, never in the repo
+    volumes: ["./data:/app/data", "./samples:/app/samples"]
+    restart: unless-stopped

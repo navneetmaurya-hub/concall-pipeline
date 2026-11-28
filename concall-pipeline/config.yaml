@@ -1,0 +1,23 @@
+# Watchlist: 8 companies across sectors.
+# scrip_code = BSE code. Verify each code on bseindia.com before relying on it.
+companies:
+  - {symbol: HDFCBANK,   name: HDFC Bank Ltd,            scrip_code: "500180", sector: Bank}
+  - {symbol: BAJFINANCE, name: Bajaj Finance Ltd,        scrip_code: "500034", sector: NBFC}
+  - {symbol: MARUTI,     name: Maruti Suzuki India Ltd,  scrip_code: "532500", sector: Auto}
+  - {symbol: SUNPHARMA,  name: Sun Pharmaceutical Industries Ltd, scrip_code: "524715", sector: Pharma}
+  - {symbol: TCS,        name: Tata Consultancy Services Ltd, scrip_code: "532540", sector: IT}
+  - {symbol: INFY,       name: Infosys Ltd,              scrip_code: "500209", sector: IT}
+  - {symbol: ITC,        name: ITC Ltd,                  scrip_code: "500875", sector: FMCG}
+  - {symbol: LT,         name: Larsen & Toubro Ltd,      scrip_code: "500510", sector: Capital Goods}
+
+watcher:
+  poll_interval_s: 90          # how often to poll both exchanges
+  poll_jitter_s: 15            # random +/- to look less robotic
+  lookback_days_initial: 45    # first poll after start: catch up on latest quarter
+  lookback_days_poll: 3        # later polls: only look at recent days
+  min_request_interval_s: 1.5  # global politeness delay between exchange requests
+  nse: true
+  bse: true
+
+pipeline:
+  max_attempts: 3

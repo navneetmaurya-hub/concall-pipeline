@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concall Pipeline</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>Concall Summaries</h1>
+  <span id="ws" class="pill off">connecting…</span>
+  <span id="queue" class="pill"></span>
+</header>
+<main>
+  <aside>
+    <h2>Companies</h2>
+    <ul id="companies"></ul>
+    <h2>Recent activity</h2>
+    <ul id="activity"></ul>
+  </aside>
+  <section id="content"><p class="muted">Select a company. New summaries appear here live.</p></section>
+</main>
+<div id="toast" hidden></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
